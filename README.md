@@ -62,3 +62,18 @@ Topic files: [01-OS-Overview-and-Services.md](Module1-OS-Introduction/01-OS-Over
   one place, with a one-line summary table at the end for quick recall.
 
 More modules will be added here as they're prepared.
+
+## All five modules
+
+| Module | Folder | What is inside |
+|---|---|---|
+| 1 | [Module1-OS-Introduction/](Module1-OS-Introduction/) + [Module1-Question-Answers/](Module1-Question-Answers/) | 10 topic notes, 9 paper answer files, cheat sheet, mapping index |
+| 2 | [Module2-Process-Management/](Module2-Process-Management/) + [Module2-Question-Answers/](Module2-Question-Answers/) | 7 topic notes, 9 paper files, all 12 CPU scheduling numericals |
+| 3 | [Module3-Synchronization-Deadlock/](Module3-Synchronization-Deadlock/) | 7 topic notes plus Module3-Answers.md covering all 45 PYQs by topic, with 4 verified Banker's tables |
+| 4 | [Module4-Memory-Management/](Module4-Memory-Management/) | 4 topic notes plus Module4-Answers.md covering all 48 PYQs by topic, with fit and page replacement numericals |
+| 5 | [Module5-File-Storage-Protection/](Module5-File-Storage-Protection/) | 4 topic notes plus Module5-Answers.md covering all 49 PYQs by topic, with disk numericals and 2 C programs |
+
+Every answer follows the same pattern: definition, numbered points, one line syntax or rule, diagram wherever the question asks for one, and a closing line. Questions are arranged by **syllabus topic**, not by paper order, and every PYQ is placed under the topic it belongs to.
+
+All numericals were computed by code and checked: CPU scheduling averages, Banker's safe sequences, page replacement fault counts and disk head movement.
+
